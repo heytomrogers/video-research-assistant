@@ -1,0 +1,12 @@
+__pycache__/
+.venv/
+.DS_Store
+video-research-output*/
+video-research-frames*/
+*.mp4
+*.mov
+*.mp3
+*.wav
+*.vtt
+*.srt
+!examples/sample.srt
